@@ -1,0 +1,18 @@
+[images]
+  remote_images = ["https://source.unsplash.com/.*", "https://images.unsplash.com/.*", "https://ext.same-assets.com/.*", "https://ugc.same-assets.com/.*"]
+
+[build]
+  command = "rm -rf node_modules package-lock.json && npm install && npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+  VITE_SUPABASE_URL = "https://qxbrihjierxwckpqniob.supabase.co"
+  VITE_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InF4YnJpaGppZXJ4d2NrcHFuaW9iIiwicm9sZSI6ImFub24iLCJpYXQiOjE3Njc4MTc0MzQsImV4cCI6MjA4MzM5MzQzNH0.OOF7PAZYrGC1_FRtUcoxEFTiCIdO53N7P85y_UsLkpM"
+  VITE_FEATURE_MESSAGING = "true"
+  VITE_FEATURE_MESSAGING_REALTIME = "false"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

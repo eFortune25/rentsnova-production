@@ -1,0 +1,152 @@
+LEASE AGREEMENT
+
+Disclaimer: This document is a general sample lease provided for convenience only and does not constitute legal advice. Property and tenancy laws vary by country and locality. Parties are encouraged to adapt this template and, where necessary, seek professional legal advice.
+
+________________________________________
+
+1. PARTIES
+
+This Lease Agreement is entered into on {{lease_start_date}} between:
+
+Landlord: {{landlord_full_name}}
+ID / Registration No.: {{landlord_id}}
+Address: {{landlord_address}}
+Phone / Email: {{landlord_contact}}
+
+AND
+
+Tenant: {{tenant_full_name}}
+ID / Registration No.: {{tenant_id}}
+Address: {{tenant_address}}
+Phone / Email: {{tenant_contact}}
+
+________________________________________
+
+2. PROPERTY
+
+The Landlord hereby leases to the Tenant the premises located at:
+{{property_full_address}}
+
+Property Type: {{studio / apartment / house / other}}
+Unit Description: {{unit_description}}
+
+________________________________________
+
+3. USE OF PREMISES
+
+The premises shall be used for {residential or commercial} purposes.
+No other use, subletting, or assignment is permitted without the prior written consent of the Landlord.
+Maximum authorized occupants: {{max_occupants}}
+
+________________________________________
+
+4. LEASE TERM
+
+This lease shall commence on {{lease_start_date}} and end on {{lease_end_date}}, for a total duration of {{lease_duration}}.
+
+Renewal:
+☐ Automatic upon mutual agreement
+☐ Subject to signing a new contract
+☐ No automatic renewal
+
+Notice period for non-renewal: {{notice_period}} months.
+
+________________________________________
+
+5. RENT
+
+Monthly Rent: {{monthly_rent}} {{currency}}
+Payment Frequency: ☐ Monthly ☐ Quarterly ☐ Other: {{payment_frequency}}
+Payment Method: {{cash / bank transfer / mobile money / other}}
+Rent is due on or before the {{payment_due_day}} of each period.
+Late Payment Penalty (if any): {{late_fee_terms}}
+
+________________________________________
+
+6. SECURITY DEPOSIT / ADVANCE PAYMENT
+
+Security Deposit: {{deposit_amount}} {{currency}}
+Advance Rent (if applicable): {{advance_months}} month(s)
+Deposit shall be refundable if at the end of the lease, the property is in same conditions as it was at the beginning of the lease.
+
+________________________________________
+
+7. UTILITIES & SERVICES
+
+The Tenant shall be solely responsible for the payment of electricity and water consumption.
+
+________________________________________
+
+8. MAINTENANCE & REPAIRS
+
+The Tenant shall keep the premises clean and in good condition.
+The Landlord is responsible for structural repairs unless damage is caused by misuse or negligence by the Tenant.
+
+________________________________________
+
+9. INSPECTION & ACCESS
+
+The Landlord may inspect the premises with at least {{inspection_notice_hours}} hours' notice, except in emergencies.
+
+________________________________________
+
+10. ALTERATIONS
+
+No structural modification or permanent alteration shall be made without written approval from the Landlord.
+
+________________________________________
+
+11. PARKING
+
+The Tenant shall be entitled to use the parking and he/she is entitled to {{number_of_parking_spaces}} parking. Parking area is not secure. The Landlord shall not be liable for loss, theft, or damage to vehicles or property left in the parking area, except in cases of proven negligence.
+
+The Tenant shall comply with all parking rules and shall not obstruct access roads or common areas. Unauthorized vehicles or misuse of the parking area may result in towing or revocation of parking privileges in accordance with house rules and applicable law.
+
+________________________________________
+
+12. TERMINATION
+
+Early termination by Tenant requires {{termination_notice_period}} months' written notice.
+Early termination by Landlord requires {{termination_notice_period}} months' written notice, except in cases of serious breach.
+
+________________________________________
+
+13. DEFAULT
+
+Failure to pay rent or comply with this agreement may result in termination in accordance with applicable local laws.
+
+________________________________________
+
+14. FORCE MAJEURE
+
+Neither party shall be liable for failure to perform due to events beyond reasonable control (natural disasters, civil unrest, government actions, etc.).
+
+________________________________________
+
+15. DISPUTE RESOLUTION
+
+Any dispute arising from the interpretation or execution of this Lease Agreement shall first be resolved through amicable settlement between the parties.
+
+If such amicable settlement fails, either party shall be free to pursue any legal remedies available under the applicable laws and before the competent courts.
+
+________________________________________
+
+16. GOVERNING LAW
+
+This Agreement shall be governed by the laws of {{governing_country}}.
+
+________________________________________
+
+17. SIGNATURES
+
+Executed in two original copies on {{signature_date}}.
+
+LANDLORD
+Name: __________________________
+Signature: _____________________
+Date: _________________________
+
+TENANT
+Name: __________________________
+Signature: _____________________
+Date: _________________________
